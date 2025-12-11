@@ -111,6 +111,9 @@ export function FooterSection() {
               University of Waterloo. <em>Co-operative Education Annual Statistics Report</em>. University of
               Waterloo Co-operative and Experiential Education, 2024.
             </p>
+            <p className="pl-8 -indent-8">
+              Waterloo and McMaster Software Engineering Students. Personal interview. 2024.
+            </p>
           </div>
         </div>
 

@@ -47,7 +47,7 @@ export function ImpactSection() {
         </StaggeredList>
         <p className="text-xs font-mono text-muted-foreground mt-4">
           <span className="text-primary">
-            (Anonymous student interviews; online testimonials)
+            (Interview with Waterloo and McMaster Software Engineering Students, 2026 and 2027 Graduates)
           </span>
         </p>
 
