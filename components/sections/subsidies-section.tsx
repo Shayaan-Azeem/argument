@@ -32,11 +32,10 @@ export function SubsidiesSection() {
 
         <div className="space-y-6 text-lg leading-relaxed mb-12">
           <p>
-            Co op wage subsidies lower labour costs considerably. although designed to help students gain experience,
-            the program creates a powerful incentive for employers to hire rotating temporary workers rather than full
-            time junior employees{" "}
+            Co-op wage subsidies lower labour costs considerably. Although designed to help students gain experience,
+            the program creates a powerful incentive for employers to hire rotating temporary workers rather than full-time junior employees{" "}
             <span className="text-xs font-mono text-foreground font-bold">
-              (ESDC Canada Summer Jobs Evaluation, 2022)
+              (Employment and Social Development Canada)
             </span>
             .
           </p>
@@ -48,19 +47,19 @@ export function SubsidiesSection() {
           <AnimatedStat value={76} suffix="%" label="rely on subsidy funding to create the role" />
         </div>
         <p className="text-xs font-mono text-muted-foreground mb-8 -mt-6">
-          <span className="text-foreground font-bold">Source: CEWIL Canada Employer Survey, 2023</span>
+          <span className="text-foreground font-bold">(CEWIL Canada)</span>
         </p>
 
         <p className="text-lg mb-8">
           <AnimatedText effect="underline" delay={400}>
             These numbers show systemic dependence.
           </AnimatedText>{" "}
-          many roles exist only because they are subsidized, not because they reflect genuine long term hiring needs.
+          Many roles exist only because they are subsidized, not because they reflect genuine long-term hiring needs.
         </p>
 
         <div className="bg-card border-3 border-foreground p-8 mb-12 shadow-md">
           <p className="text-lg mb-6">
-            Employers can receive subsidies every term. this turns many roles into repeating four month cycles:
+            Employers can receive subsidies every term. This turns many roles into repeating four-month cycles:
           </p>
           <div ref={ref} className="flex flex-wrap items-center gap-3 font-mono text-lg font-bold">
             {cycleSteps.map((step, index) => (
@@ -91,14 +90,14 @@ export function SubsidiesSection() {
           </div>
           <p className="mt-6 text-xl font-bold">
             <AnimatedText effect="underline" delay={1000}>
-              the job remains, but the opportunity for a permanent employee does not.
+              The job remains, but the opportunity for a permanent employee does not.
             </AnimatedText>
           </p>
         </div>
 
-        <AnimatedBarChart title="which employers would hire without subsidy" data={subsidyData} showPercentage />
+        <AnimatedBarChart title="Which Employers Would Hire Without Subsidy" data={subsidyData} showPercentage />
         <p className="text-xs font-mono text-muted-foreground mt-3">
-          <span className="text-foreground font-bold">Source: CEWIL Canada Employer Survey, 2023</span>
+          <span className="text-foreground font-bold">(CEWIL Canada)</span>
         </p>
       </div>
     </ScrollSection>

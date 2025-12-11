@@ -7,9 +7,9 @@ import { AnimatedText } from "@/components/animated-text"
 import { StaggeredList } from "@/components/staggered-list"
 
 const quotes = [
-  "i completed three internships but was told i still did not have enough experience for entry level work.",
-  "they said they could hire me only if i was subsidy eligible again.",
-  "the job i did as a co op student does not exist as a full time role.",
+  "I completed three internships but was told I still did not have enough experience for entry-level work.",
+  "They said they could hire me only if I was subsidy-eligible again.",
+  "The job I did as a co-op student does not exist as a full-time role.",
 ]
 
 export function ImpactSection() {
@@ -30,7 +30,7 @@ export function ImpactSection() {
           <h3 className="font-bold text-xl mb-6">
             At the University of Waterloo:{" "}
             <span className="text-xs font-mono text-primary font-normal">
-              (University of Waterloo Co-operative Education, 2024)
+              (University of Waterloo)
             </span>
           </h3>
           <div className="grid md:grid-cols-2 gap-6">
@@ -47,7 +47,7 @@ export function ImpactSection() {
         </StaggeredList>
         <p className="text-xs font-mono text-muted-foreground mt-4">
           <span className="text-primary">
-            Source: Anonymous student interviews, r/uwaterloo, LinkedIn testimonials, 2024
+            (Anonymous student interviews; online testimonials)
           </span>
         </p>
 

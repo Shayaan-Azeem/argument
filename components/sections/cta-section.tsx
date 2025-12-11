@@ -9,18 +9,18 @@ import { useState } from "react"
 
 const ctas = [
   {
-    audience: "For students",
-    action: "choose employers who demonstrate long term commitment.",
+    audience: "For Students",
+    action: "Choose employers who demonstrate long-term commitment.",
     color: "var(--chart-1)",
   },
   {
-    audience: "For voters",
-    action: "ask representatives to review subsidy effectiveness.",
+    audience: "For Voters",
+    action: "Ask representatives to review subsidy effectiveness.",
     color: "var(--chart-3)",
   },
   {
-    audience: "For policy makers",
-    action: "align incentives with real job creation.",
+    audience: "For Policy Makers",
+    action: "Align incentives with real job creation.",
     color: "var(--chart-2)",
   },
 ]
@@ -86,7 +86,7 @@ export function CTASection() {
           asChild
         >
           <a href="#pipeline">
-            read the full investigation
+            Read the Full Investigation
             <span className="ml-2 inline-block transition-transform group-hover:translate-x-1">→</span>
           </a>
         </Button>

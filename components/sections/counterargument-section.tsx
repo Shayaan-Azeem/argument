@@ -33,7 +33,7 @@ export function CounterargumentSection() {
               Counterargument
             </h3>
             <p className="text-lg leading-relaxed">
-              Subsidies give students valuable experience. companies cannot hire without financial support. automation
+              Subsidies give students valuable experience. Companies cannot hire without financial support. Automation
               and economic pressure explain declining junior roles.
             </p>
           </div>
@@ -53,11 +53,11 @@ export function CounterargumentSection() {
                 </AnimatedText>
               </p>
               <p>
-                if a job disappears when subsidies disappear,{" "}
-                <strong>it was never a genuine entry level position.</strong>
+                If a job disappears when subsidies disappear,{" "}
+                <strong>it was never a genuine entry-level position.</strong>
               </p>
               <p>
-                Economic explanations do not align with the data. subsidized placements remain unchanged while permanent
+                Economic explanations do not align with the data. Subsidized placements remain unchanged while permanent
                 roles collapse, indicating substitution, not technological displacement.
               </p>
             </div>

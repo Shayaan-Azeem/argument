@@ -5,11 +5,11 @@ import { useScrollAnimation } from "@/hooks/use-scroll-animation"
 import { cn } from "@/lib/utils"
 
 const policies = [
-  "limit how many times subsidies can be used for the same job",
-  "require transparent reporting on long term employment outcomes",
-  "reserve subsidies for training roles, not operational labour",
-  "link repeat funding to conversion performance",
-  "ensure students understand subsidy eligibility",
+  "Limit how many times subsidies can be used for the same job",
+  "Require transparent reporting on long-term employment outcomes",
+  "Reserve subsidies for training roles, not operational labour",
+  "Link repeat funding to conversion performance",
+  "Ensure students understand subsidy eligibility",
 ]
 
 export function SolutionsSection() {
@@ -28,7 +28,7 @@ export function SolutionsSection() {
         <div ref={ref} className="border-3 border-foreground bg-card p-8 shadow-md">
           <h3 className="font-bold text-2xl mb-2">Policy Recommendations:</h3>
           <p className="text-xs font-mono text-foreground font-bold mb-6">
-            (Based on ESDC 2022; OECD Youth Employment Review 2023)
+            (Employment and Social Development Canada; OECD)
           </p>
           <ul className="space-y-4">
             {policies.map((policy, index) => (

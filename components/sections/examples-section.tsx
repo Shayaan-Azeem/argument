@@ -11,25 +11,25 @@ const companies = [
     name: "Shopify",
     logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Shopify_logo_2018.svg/1200px-Shopify_logo_2018.svg.png",
     description: "Hiring approximately 1,000 engineering interns for 2025.",
-    source: "TechTalent.ca, 2024",
+    source: "TechTalent.ca",
   },
   {
     name: "Nokia",
     logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Nokia_2023.svg/2560px-Nokia_2023.svg.png",
-    description: "Recurring four month co ops in software, hardware, and testing.",
-    source: "Nokia Careers Portal, 2024",
+    description: "Recurring four-month co-ops in software, hardware, and testing.",
+    source: "Nokia",
   },
   {
     name: "Groq",
     logo: "https://miro.medium.com/v2/resize:fit:1400/1*b9wiAr_HG6ct7uYtCnf0xA.png",
-    description: "Interns contribute directly to production level engineering work.",
-    source: "Groq Careers Portal, 2024",
+    description: "Interns contribute directly to production-level engineering work.",
+    source: "Groq",
   },
   {
     name: "IBM",
     logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/IBM_logo.svg/2560px-IBM_logo.svg.png",
-    description: "Multiple internship cycles per year. many roles return each term without converting.",
-    source: "IBM Careers Portal, 2024",
+    description: "Multiple internship cycles per year. Many roles return each term without converting.",
+    source: "IBM",
   },
 ]
 
@@ -89,13 +89,13 @@ export function ExamplesSection() {
           <p className="text-lg">
             These companies are not acting irresponsibly.{" "}
             <span className="underline-thesis">
-              they are responding rationally to a system that rewards temporary subsidized hiring over permanent junior
+              They are responding rationally to a system that rewards temporary subsidized hiring over permanent junior
               employment.
             </span>
           </p>
         </div>
 
-        <AnimatedBarChart title="Shopify intern intake vs junior tech postings" data={shopifyData} />
+        <AnimatedBarChart title="Shopify Intern Intake vs. Junior Tech Postings" data={shopifyData} />
 
         <p className="text-sm text-muted-foreground mt-4 font-mono">
           Shopify interns: <strong>988</strong> | Tech junior postings: <strong>444</strong>
@@ -103,7 +103,7 @@ export function ExamplesSection() {
         <p className="text-sm text-muted-foreground mt-2">
           Shopify's intern volume now exceeds junior postings in the broader tech sector, reflecting the national shift
           toward temporary student labour{" "}
-          <span className="text-xs text-foreground font-bold">(Indeed Hiring Lab Canada, 2024)</span>.
+          <span className="text-xs text-foreground font-bold">(Indeed Hiring Lab)</span>.
         </p>
       </div>
     </ScrollSection>

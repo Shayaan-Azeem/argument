@@ -17,18 +17,18 @@ export function FooterSection() {
               <h3 className="font-mono font-bold text-sm uppercase tracking-wider mb-3 text-foreground">
                 For Students
               </h3>
-              <p className="text-lg">choose employers who demonstrate long term commitment to hiring.</p>
+              <p className="text-lg">Choose employers who demonstrate long-term commitment to hiring.</p>
             </div>
             <div className="border-3 border-foreground bg-card p-6 shadow-md">
               <h3 className="font-mono font-bold text-sm uppercase tracking-wider mb-3 text-foreground">For Voters</h3>
-              <p className="text-lg">ask representatives to examine subsidy effectiveness.</p>
+              <p className="text-lg">Ask representatives to examine subsidy effectiveness.</p>
             </div>
             <div className="border-3 border-foreground bg-card p-6 shadow-md">
               <h3 className="font-mono font-bold text-sm uppercase tracking-wider mb-3 text-foreground">
                 For Policy Makers
               </h3>
               <p className="text-lg">
-                redesign incentives to promote real job creation, not endless cycles of temporary labour.
+                Redesign incentives to promote real job creation, not endless cycles of temporary labour.
               </p>
             </div>
           </div>
@@ -61,60 +61,55 @@ export function FooterSection() {
           <h4 className="font-mono font-bold text-lg mb-6">WORKS CITED</h4>
           <div className="space-y-4 text-sm text-muted-foreground">
             <p className="pl-8 -indent-8">
-              CEWIL Canada. (2023). <em>National Survey on Work-Integrated Learning Outcomes</em>. Co-operative
-              Education and Work-Integrated Learning Canada. https://www.cewilcanada.ca/
+              CEWIL Canada. <em>Employer Survey on Work-Integrated Learning</em>. Co-operative Education and
+              Work-Integrated Learning Canada, 2023.
             </p>
             <p className="pl-8 -indent-8">
-              CEWIL Canada. (2023). <em>Employer Survey on Work-Integrated Learning</em>. Co-operative Education and
-              Work-Integrated Learning Canada. https://www.cewilcanada.ca/
+              CEWIL Canada. <em>National Survey on Work-Integrated Learning Outcomes</em>. Co-operative
+              Education and Work-Integrated Learning Canada, 2023.
             </p>
             <p className="pl-8 -indent-8">
-              Employment and Social Development Canada (ESDC). (2022).{" "}
-              <em>Evaluation of the Canada Summer Jobs Program</em>. Government of Canada.
-              https://www.canada.ca/en/employment-social-development.html
+              Employment and Social Development Canada.{" "}
+              <em>Evaluation of the Canada Summer Jobs Program</em>. Government of Canada, 2022.
             </p>
             <p className="pl-8 -indent-8">
-              Groq. (2024). <em>Careers - Internship Programs</em>. Groq, Inc. https://groq.com/careers/
+              Groq. <em>Careers - Internship Programs</em>. Groq, Inc., 2024.
             </p>
             <p className="pl-8 -indent-8">
-              IBM. (2024). <em>IBM Careers - Student and Intern Programs</em>. International Business Machines
-              Corporation. https://www.ibm.com/careers/
+              IBM. <em>IBM Careers - Student and Intern Programs</em>. International Business Machines
+              Corporation, 2024.
             </p>
             <p className="pl-8 -indent-8">
-              Indeed Hiring Lab. (2024). <em>Canadian Labour Market Overview: Entry-Level Job Trends</em>. Indeed.
-              https://www.hiringlab.org/
+              Indeed Hiring Lab. <em>Canadian Labour Market Overview: Entry-Level Job Trends</em>. Indeed, 2024.
             </p>
             <p className="pl-8 -indent-8">
-              National Association of Colleges and Employers (NACE). (2023). <em>Internship & Co-op Survey Report</em>.
-              NACE. https://www.naceweb.org/
+              National Association of Colleges and Employers. <em>Internship and Co-op Survey Report</em>.
+              NACE, 2023.
             </p>
             <p className="pl-8 -indent-8">
-              Nokia. (2024). <em>Nokia Careers - Student Programs</em>. Nokia Corporation.
-              https://www.nokia.com/careers/
+              Nokia. <em>Nokia Careers - Student Programs</em>. Nokia Corporation, 2024.
             </p>
             <p className="pl-8 -indent-8">
-              OECD. (2023). <em>Education at a Glance 2023: OECD Indicators</em>. Organisation for Economic Co-operation
-              and Development. https://www.oecd.org/education/
+              OECD. <em>Education at a Glance 2023: OECD Indicators</em>. Organisation for Economic Co-operation
+              and Development, 2023.
             </p>
             <p className="pl-8 -indent-8">
-              OECD. (2023). <em>Youth Employment Policy Review: Canada</em>. Organisation for Economic Co-operation and
-              Development. https://www.oecd.org/employment/youth/
+              OECD. <em>Youth Employment Policy Review: Canada</em>. Organisation for Economic Co-operation and
+              Development, 2023.
             </p>
             <p className="pl-8 -indent-8">
-              Statistics Canada. (2024). <em>Labour Force Survey: Youth Unemployment Rates</em>. Government of Canada.
-              https://www.statcan.gc.ca/
+              Statistics Canada. <em>Labour Force Survey: Entry-Level Job Postings Analysis</em>.
+              Government of Canada, 2024-2025.
             </p>
             <p className="pl-8 -indent-8">
-              Statistics Canada. (2024-2025). <em>Labour Force Survey: Entry-Level Job Postings Analysis</em>.
-              Government of Canada. https://www.statcan.gc.ca/
+              Statistics Canada. <em>Labour Force Survey: Youth Unemployment Rates</em>. Government of Canada, 2024.
             </p>
             <p className="pl-8 -indent-8">
-              TechTalent.ca. (2024). <em>Shopify 2025 Internship Program Announcement</em>. TechTalent Canada.
-              https://www.techtalent.ca/
+              TechTalent.ca. <em>Shopify 2025 Internship Program Announcement</em>. TechTalent Canada, 2024.
             </p>
             <p className="pl-8 -indent-8">
-              University of Waterloo. (2024). <em>Co-operative Education Annual Statistics Report</em>. University of
-              Waterloo Co-operative and Experiential Education. https://uwaterloo.ca/co-operative-education/
+              University of Waterloo. <em>Co-operative Education Annual Statistics Report</em>. University of
+              Waterloo Co-operative and Experiential Education, 2024.
             </p>
           </div>
         </div>

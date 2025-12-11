@@ -54,38 +54,38 @@ export function EntryLevelSection() {
           <AnimatedStat value={13} suffix="%" label="Graduate unemployment" />
         </div>
         <p className="text-xs font-mono text-muted-foreground mb-12">
-          <span className="text-primary">Source: Statistics Canada Labour Force Survey, 2024-2025</span>
+          <span className="text-primary">(Statistics Canada)</span>
         </p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-12">
           <div>
             <AnimatedLineChart
-              title="decline of permanent entry level jobs"
+              title="Decline of Permanent Entry-Level Jobs"
               data={declineData}
               series1Label="Permanent Entry Level"
               series1Color="var(--chart-1)"
               maxValue={80000}
             />
             <p className="text-xs font-mono text-muted-foreground mt-2">
-              <span className="text-primary">(Statistics Canada, 2024-2025)</span>
+              <span className="text-primary">(Statistics Canada)</span>
             </p>
           </div>
           <div>
             <AnimatedLineChart
-              title="stability of subsidized placements"
+              title="Stability of Subsidized Placements"
               data={stabilityData}
               series1Label="Subsidized Placements"
               series1Color="var(--chart-2)"
               maxValue={80000}
             />
             <p className="text-xs font-mono text-muted-foreground mt-2">
-              <span className="text-primary">(ESDC Program Data, 2024-2025)</span>
+              <span className="text-primary">(Employment and Social Development Canada)</span>
             </p>
           </div>
         </div>
 
         <p className="text-lg mb-6">
-          Temporary roles remain steady because they are cheap. permanent roles vanish because they are not subsidized.
+          Temporary roles remain steady because they are cheap. Permanent roles vanish because they are not subsidized.
         </p>
 
         <div
@@ -105,7 +105,7 @@ export function EntryLevelSection() {
           <p className="text-xl font-bold text-center">
             If automation or economic downturn were responsible, both categories would decline.{" "}
             <AnimatedText effect="underline" delay={700}>
-              they do not.
+              They do not.
             </AnimatedText>
           </p>
           <p className="text-center mt-4 text-muted-foreground">

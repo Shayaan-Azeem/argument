@@ -26,21 +26,21 @@ export function PipelineSection() {
 
         <StaggeredList className="space-y-6 text-lg leading-relaxed mb-12">
           <p>
-            Students do everything the system asks of them. they complete demanding programs, take multiple internships,
-            and gain real technical experience. universities promise that co op placements will open doors to stable
+            Students do everything the system asks of them. They complete demanding programs, take multiple internships,
+            and gain real technical experience. Universities promise that co-op placements will open doors to stable
             employment.
           </p>
 
           <p>
-            Yet upon graduation, new grads enter one of the most constrained junior labour markets on record{" "}
-            <span className="text-xs font-mono text-primary">(Indeed Hiring Lab, 2024)</span>. this shortage is not a
-            reflection of student ability. it is evidence of a hiring system that no longer reserves space for full time
+            Yet upon graduation, new graduates enter one of the most constrained junior labour markets on record{" "}
+            <span className="text-xs font-mono text-primary">(Indeed Hiring Lab)</span>. This shortage is not a
+            reflection of student ability. It is evidence of a hiring system that no longer reserves space for full-time
             junior roles.
           </p>
         </StaggeredList>
 
         <AnimatedBarChart
-          title="unemployment rate: new grads vs high school graduates"
+          title="Unemployment Rate: New Graduates vs. High School Graduates"
           data={unemploymentData}
           showPercentage
           horizontal
@@ -52,9 +52,9 @@ export function PipelineSection() {
         </p>
 
         <p className="text-lg mt-8">
-          Even with higher education and relevant experience, new grads face significantly higher unemployment.{" "}
+          Even with higher education and relevant experience, new graduates face significantly higher unemployment.{" "}
           <AnimatedText effect="underline" delay={500}>
-            this contradicts the common assumption that more experience or more education alone solves the entry level
+            This contradicts the common assumption that more experience or more education alone solves the entry-level
             problem.
           </AnimatedText>
         </p>

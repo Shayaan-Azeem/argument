@@ -16,23 +16,23 @@ export function ConversionSection() {
     {
       stat: "36 percent",
       text: "of students receive job offers in their field",
-      source: "(CEWIL Canada, 2023)",
+      source: "(CEWIL Canada)",
     },
     {
       stat: "20 percent",
-      text: "of employers have no intention of hiring long term",
-      source: "(CEWIL Canada Employer Survey, 2023)",
+      text: "of employers have no intention of hiring long-term",
+      source: "(CEWIL Canada)",
     },
     {
       stat: "30 to 48 percent",
-      text: "transition to full time roles",
-      source: "(NACE, 2023)",
-      prefix: "only",
+      text: "transition to full-time roles",
+      source: "(NACE)",
+      prefix: "Only",
     },
     {
       stat: "66 percent",
       text: "do not remain with their student employer",
-      source: "(University of Waterloo Co-op Statistics, 2024)",
+      source: "(University of Waterloo)",
     },
   ]
 
@@ -52,7 +52,7 @@ export function ConversionSection() {
         <p className="text-lg mb-8">
           Subsidy programs often promise students that internships are "pathways to employment."{" "}
           <AnimatedText effect="underline" delay={500}>
-            however, national evidence shows that few of these temporary roles convert into permanent work.
+            However, national evidence shows that few of these temporary roles convert into permanent work.
           </AnimatedText>
         </p>
 
@@ -79,10 +79,10 @@ export function ConversionSection() {
           </AnimatedText>
         </p>
 
-        <AnimatedBarChart title="student to full time conversion" data={conversionData} showPercentage />
+        <AnimatedBarChart title="Student to Full-Time Conversion" data={conversionData} showPercentage />
         <p className="text-xs font-mono text-muted-foreground mt-3">
           <span className="text-primary">
-            Sources: CEWIL Canada 2023; NACE 2023; University of Waterloo Co-op Statistics 2024
+            (CEWIL Canada; NACE; University of Waterloo)
           </span>
         </p>
       </div>

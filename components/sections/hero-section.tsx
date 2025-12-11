@@ -85,7 +85,7 @@ export function HeroSection() {
             </span>
           </h1>
           <p className="font-mono text-sm md:text-base text-muted-foreground max-w-xl">
-            how subsidy programs remove the entry level and leave new grads stuck
+            How subsidy programs remove the entry level and leave new grads stuck
           </p>
         </div>
 
@@ -100,25 +100,25 @@ export function HeroSection() {
           >
             <h2 className="text-2xl md:text-3xl font-bold mb-6 leading-tight">
               <AnimatedText effect="underline" delay={800}>
-                new graduates are not the problem.
+                New graduates are not the problem.
               </AnimatedText>
               <br />
-              the system they enter is.
+              The system they enter is.
             </h2>
 
             <p className="text-lg leading-relaxed mb-6 text-muted-foreground">
               Canada has one of the most educated young workforces in the world{" "}
-              <span className="text-xs font-mono text-foreground font-bold">(OECD, 2023)</span>. yet large numbers of
-              new graduates cannot secure stable entry level work. this is not because they lack ability. it is because
-              many permanent junior roles have been replaced with temporary subsidized co op positions{" "}
-              <span className="text-xs font-mono text-foreground font-bold">(Statistics Canada, 2024)</span>. students
-              contribute meaningful labour throughout their degrees, but the same jobs rarely exist as full time
+              <span className="text-xs font-mono text-foreground font-bold">(OECD)</span>. Yet large numbers of
+              new graduates cannot secure stable entry-level work. This is not because they lack ability. It is because
+              many permanent junior roles have been replaced with temporary subsidized co-op positions{" "}
+              <span className="text-xs font-mono text-foreground font-bold">(Statistics Canada)</span>. Students
+              contribute meaningful labour throughout their degrees, but the same jobs rarely exist as full-time
               positions once they graduate.
             </p>
 
             <p className="text-xl font-bold mb-8">
               <AnimatedText effect="highlight" delay={1200}>
-                the work exists. the job does not.
+                The work exists. The job does not.
               </AnimatedText>
             </p>
 
@@ -128,7 +128,7 @@ export function HeroSection() {
               asChild
             >
               <a href="#pipeline">
-                explore the evidence
+                Explore the Evidence
                 <ChevronDown className="ml-2 h-4 w-4 bounce-arrow" />
               </a>
             </Button>
@@ -142,7 +142,7 @@ export function HeroSection() {
             )}
           >
             <AnimatedLineChart
-              title="permanent entry level jobs vs subsidized placements"
+              title="Permanent Entry-Level Jobs vs. Subsidized Placements"
               data={heroChartData}
               series1Label="Permanent Roles (collapsed)"
               series2Label="Subsidized Placements (stable)"
@@ -154,7 +154,7 @@ export function HeroSection() {
               Permanent roles: <strong>70,000 → under 30,000</strong> | Subsidized placements:{" "}
               <strong>57,000 → 60,000 (stable)</strong>{" "}
               <span className="text-xs text-foreground font-bold">
-                (Statistics Canada Labour Force Survey, 2024-2025)
+                (Statistics Canada)
               </span>
             </p>
             <p className="text-sm text-muted-foreground mt-2">
